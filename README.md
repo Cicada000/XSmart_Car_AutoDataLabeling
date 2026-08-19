@@ -1,3 +1,5 @@
+
+
 # XSmart_Car_MiscTools - AutoDataLabeling
 
 这是一个基于 Web 的智能车赛道 3D 数据可视化与自动标注工具。项目利用 Three.js 构建 3D 渲染管线，实现了赛道场景 ZIP 导入、多圈数元素过滤、车辆轨迹随动模拟、像素级精准包围盒提取，以及一键导出符合标准深度学习训练格式（COCO 标注、语义/实例分割掩码、相机参数）的数据集。
@@ -52,7 +54,7 @@ XSmart_Car_MiscTools/
     ├── index.html                     # Web 主页面入口
     ├── map.png                        # 默认缓存地面底图
     ├── track.txt                      # 默认车辆轨迹数据
-    ├── fliter.py                      # 辅助过滤 Python 脚本
+    ├── fliter.py                      # 辅助轨迹抽稀 Python 脚本（默认每 5 行取 1 行）
     ├── styles/
     │   └── main.css                   # 页面样式表
     ├── js/
